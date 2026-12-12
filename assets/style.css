@@ -99,6 +99,7 @@ h1 + p {
   flex-wrap: wrap;
   align-items: center;
   gap: 24px;
+  margin-bottom: 24px;
 }
 .nova > div {
   flex: 1 1 300px;
@@ -115,4 +116,8 @@ body:has(#skin-0:checked) .nova img {
 }
 body:has(#skin-2:checked) {
   --glow: 50%;
+}
+.skin legend {
+  padding: 0 0 12px;
+  color: var(--muted);
 }
