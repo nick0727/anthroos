@@ -21,7 +21,7 @@ body {
 	color: var(--text);
 	font-family: system-ui, sans-serif;
 }
-.soon, article, .steps li, .nova {
+article, .steps li, .nova {
   background: rgba(255, 255, 255, 0.06);
   backdrop-filter: blur(16px);
   border: 1px solid rgba(255, 255, 255, 0.12);
@@ -90,10 +90,6 @@ h1 + p {
   font-size: 1.15rem;
   color: var(--muted);
 }
-.soon {
-  max-width: 560px;
-  margin-top: 32px;
-}
 .nova {
   display: flex;
   flex-wrap: wrap;
@@ -120,5 +116,20 @@ body:has(#skin-2:checked) {
 .skin legend {
   padding: 0 0 12px;
   color: var(--muted);
-  
+}
+.download {
+  margin-top: 32px;
+  padding: 14px 32px;
+  font: inherit;
+  font-weight: 600;
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  border-radius: 999px;
+  cursor: not-allowed;
+}
+.note {
+  max-width: 60ch;
+  font-size: 0.95rem;
+  color: var(--muted);
 }
