@@ -104,7 +104,7 @@ h1 + p {
 .nova > div {
   flex: 1 1 300px;
 }
-.skin { border: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; margin: 0; }
+.skin { border: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px;  }
 .skin input { position: absolute; opacity: 0; }
 .skin label { padding: 8px 16px; border: 1px solid var(--line);
   border-radius: 999px; cursor: pointer; }
@@ -120,4 +120,5 @@ body:has(#skin-2:checked) {
 .skin legend {
   padding: 0 0 12px;
   color: var(--muted);
+  margin: 0;
 }
