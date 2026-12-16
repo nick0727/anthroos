@@ -6,6 +6,7 @@
   <meta name="color-scheme" content="dark light">
   <link rel="icon" href="../assets/anthroos-logo-1024.svg">
   <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/sections.css">
   <link rel="stylesheet" href="../assets/theme-light.css">
   <link rel="alternate" hreflang="ru" href="https://nick0727.github.io/anthroos/">
   <link rel="alternate" hreflang="en" href="https://nick0727.github.io/anthroos/en/">
@@ -22,6 +23,10 @@
 <header>
   <img src="../assets/anthroos-logo-1024.svg" alt="" width="32" height="32">
   AnthroOS
+  <nav class="nav" aria-label="Site sections">
+    <a href="#versions">Versions</a>
+    <a href="#news">News</a>
+  </nav>
   <details class="lang">
 		<summary><img src="../assets/flags/gb.svg" alt="" width="20" height="20"> EN</summary>
 		<a href="../" hreflang="ru"><img src="../assets/flags/ru.svg" alt="" width="20" height="20"> RU</a>
@@ -34,7 +39,7 @@
       <p>AnthroOS is a light Linux system built on Debian 13. Beginners do everything with buttons, experts with config files, and both see the same thing.</p>
 	  <div class="cta">
 			<button class="download" type="button" disabled>Coming soon</button>
-			<p class="note">AnthroOS is still in development and can't be downloaded yet. We'll show it when there is something to show, with no promises in advance.</p>
+			<p class="note">AnthroOS is still in development and can't be downloaded yet. We'll show it when there is something to show, with no promises in advance. <a href="#versions">About the beta</a></p>
 	  </div>
 	</section>
 <!-- Block 3 -->
@@ -146,6 +151,61 @@
 				<p>The system is in development, and part of what is described here is still only an idea.</p>
 			</article>
 			</div>
+	</section>
+<!-- Versions -->
+	<section id="versions">
+		<h2>Versions</h2>
+		<p>Releases of AnthroOS will appear here: number, date, image size and a checksum for verification.</p>
+		<div class="cards">
+			<article class="release">
+				<p class="label">In preparation</p>
+				<h3>First beta</h3>
+				<p>Launch is planned soon. There is no image to download yet: the link, size and checksum will appear here on release day.</p>
+				<dl class="facts">
+					<dt>Base</dt>
+					<dd>Debian 13</dd>
+					<dt>Installer</dt>
+					<dd>Calamares</dd>
+					<dt>Apps</dt>
+					<dd>Flatpak</dd>
+					<dt>Release date</dt>
+					<dd>will be set at release</dd>
+					<dt>Image size</dt>
+					<dd>will be shown at release</dd>
+					<dt>SHA256 checksum</dt>
+					<dd>will be shown at release</dd>
+				</dl>
+			</article>
+
+			<article>
+				<h3>How to verify an image</h3>
+				<p>A checksum is a fingerprint of a file. If, after downloading, it matches the one listed here, the file is intact and has not been replaced.</p>
+				<p>On Windows (PowerShell): <code>Get-FileHash path-to-file</code>. On Linux: <code>sha256sum file</code>.</p>
+			</article>
+		</div>
+	</section>
+<!-- News -->
+	<section id="news">
+		<h2>News</h2>
+		<div class="news">
+			<article>
+				<time datetime="2026-12-16">16 December 2026</time>
+				<h3>Versions and News sections added</h3>
+				<p>Releases and project news will appear here. The first beta is in preparation: launch is planned soon.</p>
+			</article>
+
+			<article>
+				<time datetime="2026-12-13">13 December 2026</time>
+				<h3>The site is available in English</h3>
+				<p>The site now has an English version and a language switcher in the corner of the page.</p>
+			</article>
+
+			<article>
+				<time datetime="2026-12-12">12 December 2026</time>
+				<h3>The AnthroOS site is open</h3>
+				<p>The first version of the site is published. For now this is the only place to get to know the system: it can't be downloaded yet.</p>
+			</article>
+		</div>
 	</section>
 	
   </main>

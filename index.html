@@ -6,6 +6,7 @@
   <meta name="color-scheme" content="dark light">
   <link rel="icon" href="assets/anthroos-logo-1024.svg">
   <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/sections.css">
   <link rel="stylesheet" href="assets/theme-light.css">
   <link rel="alternate" hreflang="ru" href="https://nick0727.github.io/anthroos/">
   <link rel="alternate" hreflang="en" href="https://nick0727.github.io/anthroos/en/">
@@ -22,6 +23,10 @@
 <header>
   <img src="assets/anthroos-logo-1024.svg" alt="" width="32" height="32">
   AnthroOS
+  <nav class="nav" aria-label="Разделы сайта">
+    <a href="#versions">Версии</a>
+    <a href="#news">Новости</a>
+  </nav>
   <details class="lang">
 		<summary><img src="assets/flags/ru.svg" alt="" width="20" height="20"> RU</summary>
 		<a href="en/" hreflang="en"><img src="assets/flags/gb.svg" alt="" width="20" height="20"> EN</a>
@@ -34,7 +39,7 @@
       <p>AnthroOS — лёгкая Linux-система на Debian 13. Новичок делает всё кнопками, профессионал — конфигами, и оба видят одно и то же.</p>
 	  <div class="cta">
 			<button class="download" type="button" disabled>Скоро</button>
-			<p class="note">AnthroOS пока в разработке, скачать её нельзя. Мы покажем систему, когда будет что показать, без обещаний наперёд.</p>
+			<p class="note">AnthroOS пока в разработке, скачать её нельзя. Мы покажем систему, когда будет что показать, без обещаний наперёд. <a href="#versions">О бета-версии</a></p>
 	  </div>
 	</section>
 <!-- Блок 3 -->
@@ -146,6 +151,61 @@
 				<p>Система в разработке, и часть описанного здесь пока существует как замысел.</p>
 			</article>
 			</div>
+	</section>
+<!-- Версии -->
+	<section id="versions">
+		<h2>Версии</h2>
+		<p>Здесь будут появляться выпуски AnthroOS: номер, дата, размер образа и контрольная сумма для проверки.</p>
+		<div class="cards">
+			<article class="release">
+				<p class="label">Готовится</p>
+				<h3>Первая бета-версия</h3>
+				<p>Запуск планируется в ближайшее время. Пока образа для скачивания нет: ссылка, размер и контрольная сумма появятся здесь в день выпуска.</p>
+				<dl class="facts">
+					<dt>Основа</dt>
+					<dd>Debian 13</dd>
+					<dt>Установщик</dt>
+					<dd>Calamares</dd>
+					<dt>Приложения</dt>
+					<dd>Flatpak</dd>
+					<dt>Дата выпуска</dt>
+					<dd>будет указана при выпуске</dd>
+					<dt>Размер образа</dt>
+					<dd>будет указан при выпуске</dd>
+					<dt>Контрольная сумма SHA256</dt>
+					<dd>будет указана при выпуске</dd>
+				</dl>
+			</article>
+
+			<article>
+				<h3>Как проверить образ</h3>
+				<p>Контрольная сумма — это «отпечаток» файла. Если после скачивания он совпал с указанным здесь, файл не повреждён и не подменён.</p>
+				<p>В Windows (PowerShell): <code>Get-FileHash путь-к-файлу</code>. В Linux: <code>sha256sum файл</code>.</p>
+			</article>
+		</div>
+	</section>
+<!-- Новости -->
+	<section id="news">
+		<h2>Новости</h2>
+		<div class="news">
+			<article>
+				<time datetime="2026-12-16">16 декабря 2026</time>
+				<h3>Появились разделы «Версии» и «Новости»</h3>
+				<p>Здесь будут выпуски системы и новости проекта. Первая бета-версия готовится: запуск планируется в ближайшее время.</p>
+			</article>
+
+			<article>
+				<time datetime="2026-12-13">13 декабря 2026</time>
+				<h3>Сайт на английском языке</h3>
+				<p>У сайта появилась английская версия и переключатель языков в углу страницы.</p>
+			</article>
+
+			<article>
+				<time datetime="2026-12-12">12 декабря 2026</time>
+				<h3>Сайт AnthroOS открыт</h3>
+				<p>Опубликована первая версия сайта. Познакомиться с системой пока можно только здесь: скачать её нельзя.</p>
+			</article>
+		</div>
 	</section>
 	
   </main>

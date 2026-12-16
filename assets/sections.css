@@ -1,0 +1,44 @@
+/* Навигация в шапке */
+header { flex-wrap: wrap; }
+.nav { display: flex; gap: 20px; margin-left: 16px; }
+.nav a { color: var(--muted); text-decoration: none; }
+.nav a:hover, .nav a:focus-visible { color: var(--text); }
+
+/* Плавная прокрутка к разделам, если человек не просил убрать анимацию */
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+/* Раздел «Версии» */
+.release { border-color: color-mix(in srgb, var(--accent) 45%, transparent); }
+.facts {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 8px 20px;
+  margin: 16px 0 0;
+}
+.facts dt { color: var(--muted); }
+.facts dd { margin: 0; }
+code {
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--text) 10%, transparent);
+  font-size: 0.9em;
+}
+
+/* Раздел «Новости» */
+.news { display: grid; gap: 16px; }
+.news time {
+  display: block;
+  color: var(--muted);
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* Узкие экраны: навигация переходит на вторую строку шапки */
+@media (max-width: 560px) {
+  .nav { order: 3; width: 100%; margin-left: 0; }
+  .facts { grid-template-columns: 1fr; gap: 2px; }
+  .facts dd { margin-bottom: 10px; }
+}
