@@ -155,12 +155,12 @@
 <!-- Versions -->
 	<section id="versions">
 		<h2>Versions</h2>
-		<p>Releases of AnthroOS will appear here: number, date, image size and a checksum for verification.</p>
-		<div class="cards">
+		<p>All AnthroOS releases are collected here: the current version on top, the archive below it.</p>
+		<div class="stack">
 			<article class="release">
-				<p class="label">In preparation</p>
+				<p class="label">Current version · in preparation</p>
 				<h3>First beta</h3>
-				<p>Launch is planned soon. There is no image to download yet: the link, size and checksum will appear here on release day.</p>
+				<p>Launch is planned soon. There is no image to download yet: the link, exact size and checksum will appear here on release day.</p>
 				<dl class="facts">
 					<dt>Base</dt>
 					<dd>Debian 13</dd>
@@ -171,16 +171,45 @@
 					<dt>Release date</dt>
 					<dd>will be set at release</dd>
 					<dt>Image size</dt>
-					<dd>will be shown at release</dd>
+					<dd>about 2.5 GB</dd>
 					<dt>SHA256 checksum</dt>
 					<dd>will be shown at release</dd>
 				</dl>
+				<button class="download" type="button" disabled>Coming soon</button>
 			</article>
 
 			<article>
+				<p class="label">Archive</p>
+				<h3>Previous versions</h3>
+				<p>There are no earlier releases yet. When new versions come out, the previous ones will stay here: each with its date, size, checksum, download link and a list of changes.</p>
+				<!-- ARCHIVE VERSION TEMPLATE. Copy the block, replace the data and paste it above this line.
+				<details class="archive-item">
+					<summary>Version 0.0 · 1 January 2027 · 2.5 GB</summary>
+					<dl class="facts">
+						<dt>Release date</dt>
+						<dd>1 January 2027</dd>
+						<dt>Image size</dt>
+						<dd>2.5 GB</dd>
+						<dt>SHA256 checksum</dt>
+						<dd><code>paste the checksum</code></dd>
+						<dt>Download</dt>
+						<dd><a href="LINK">file-name.iso</a></dd>
+					</dl>
+					<p>What's new: briefly describe the changes.</p>
+				</details>
+				-->
+			</article>
+
+			<article>
+				<p class="label">Verification</p>
 				<h3>How to verify an image</h3>
 				<p>A checksum is a fingerprint of a file. If, after downloading, it matches the one listed here, the file is intact and has not been replaced.</p>
-				<p>On Windows (PowerShell): <code>Get-FileHash path-to-file</code>. On Linux: <code>sha256sum file</code>.</p>
+				<dl class="facts">
+					<dt>Windows (PowerShell)</dt>
+					<dd><code>Get-FileHash path-to-file</code></dd>
+					<dt>Linux</dt>
+					<dd><code>sha256sum file</code></dd>
+				</dl>
 			</article>
 		</div>
 	</section>
